@@ -10,3 +10,6 @@
 7. * Link product: https://recruit.locus-inc.co.jp/person
    * Link test: http://54.255.49.227:8080/about
    * Công ty khác code: https://recruit.nasahome.co.jp/interviews
+
+8. * Link test：http://54.255.49.227:8080/about
+   * Link test WP：　 http://54.255.49.227:8080/wp-admin/
